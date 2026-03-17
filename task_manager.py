@@ -31,7 +31,7 @@ while not sair:
         except ValueError:
             print("X Digite um número válido")
 
-    elif opcao == "4":
+    elif opcao == "5":
         confirmacao = input("Tem certeza que deseja sair? (s/n): ")
         if confirmacao.lower() == "s":
             sair = True
